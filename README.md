@@ -94,3 +94,10 @@ The sidebar navigation provides visual selection feedback rather than separate f
 © 2026 Training 2026. All rights reserved.
 
 **Developed as an AI-assisted web development training assignment.**
+
+Student Name: Israa Eid
+Id: missing
+
+Evaluation: 
+9.5/10
+1. the only issue is that the add button is not in right position. 
